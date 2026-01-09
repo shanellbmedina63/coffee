@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+        <meta name="keywords" content="coffee, coffee shop, espresso, latte, cappuccino, coffee beans, barista, cafe, specialty coffee, coffee drinks, coffee menu, coffee brewing, coffee culture, coffee lovers, coffeehouse, coffee recipes, coffee tasting, coffee roasters, coffee equipment, coffee accessories, coffee trends, " />
+        <meta name="description" content="Discover the ultimate coffee experience at our artisanal coffee shop, where passion meets quality. Savor freshly roasted beans, expertly brewed to perfection, in a cozy and inviting atmosphere. Whether you're a coffee connoisseur or just looking for a relaxing place to unwind, our café offers a diverse menu of specialty coffees, teas, and delectable pastries. Join us for a memorable sip and enjoy free Wi-Fi in the heart of the city." />
+
+        <title>Brewing Dreams, One Cup at a Time</title>
+
+        <link rel="stylesheet" href="css/bootstrap.min.css" />
+        <link rel="stylesheet" href="css/styles.css" />
+        <link rel="stylesheet" href="css/font-awesome.min.css" />
+        <link rel='stylesheet' href='css/boxicons.min.css'>
+        <link rel="stylesheet" href="css/aos.css">
+        <link rel="stylesheet" href="css/bootstrap-icons.css">
+        <link rel="stylesheet" href="css/swiper-bundle.min.css" />
+    </head>
+    <body>
+    
+    <!-- Header Block: Asymmetric Split Design with Diagonal Accent -->
+<header class="header-asymmetric-diagonal oupddbl" id="header-nav-block">
+    <div class="header-container">
+    <!-- Brand Section with Diagonal Background -->
+    <div class="brand-section">
+        <a href="index.html" class="brand-logo">
+        <svg class="logo-icon" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M25 5L45 15V35L25 45L5 35V15L25 5Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+            <circle cx="25" cy="25" r="8" fill="currentColor"/>
+        </svg>
+        <span class="brand-name">EIHLK</span>
+        </a>
+    </div>
+
+    <!-- Navigation Section -->
+    <nav class="main-navigation oupddbl">
+        <!-- Desktop Menu -->
+        <ul class="nav-menu desktop-menu">
+        <li class="nav-item">
+            <a href="index.html" class="nav-link">Home</a>
+        </li>
+        <li class="nav-item has-dropdown">
+            <button class="nav-link dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+            Pages
+            <svg class="dropdown-arrow" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            </button>
+            <ul class="dropdown-menu-new">
+            <li><a href="discover-the-art-of-coffee-with-eihlks-barista-training-program.html" class="dropdown-link">Discover the Art of Coffee with EIHLK's Barista Training Program</a></li>
+            <li><a href="celebrating-the-passion-of-coffee-lovers-with-eihlk.html" class="dropdown-link">Celebrating the Passion of Coffee Lovers with EIHLK</a></li>
+            </ul>
+        </li>
+        <li class="nav-item">
+            <a href="contact.html" class="nav-link">Contact</a>
+        </li>
+        <li class="nav-item">
+            <a href="reviews.html" class="nav-link">Testimonials</a>
+        </li>
+        <li class="nav-item">
+            <a href="#about" class="nav-link">About</a>
+        </li>
+        </ul>
+
+        <!-- Search Form -->
+        <form action="order.php" method="get" class="header-search-form">
+        <input type="search" name="q" class="search-input" placeholder="Search..." aria-label="Search">
+        <button type="submit" class="search-button" aria-label="Search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <circle cx="11" cy="11" r="8"/>
+            <path d="M21 21l-4.35-4.35"/>
+            </svg>
+        </button>
+        </form>
+
+        <!-- Hamburger Menu Button -->
+        <button class="hamburger-menu oupddbl" aria-label="Toggle menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay">
+        <div class="mobile-menu-content">
+        <button class="mobile-close" aria-label="Close menu">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M18 6L6 18M6 6l12 12"/>
+            </svg>
+        </button>
+        
+        <ul class="mobile-nav-menu oupddbl">
+            <li class="mobile-nav-item">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            </li>
+            <li class="mobile-nav-item mobile-has-dropdown">
+            <button class="mobile-nav-link mobile-dropdown-trigger">
+                Pages
+                <svg class="mobile-dropdown-arrow" width="14" height="9" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+            <ul class="mobile-dropdown-menu-new">
+                <li><a href="discover-the-art-of-coffee-with-eihlks-barista-training-program.html" class="mobile-dropdown-link">Discover the Art of Coffee with EIHLK's Barista Training Program</a></li>
+                <li><a href="celebrating-the-passion-of-coffee-lovers-with-eihlk.html" class="mobile-dropdown-link">Celebrating the Passion of Coffee Lovers with EIHLK</a></li>
+            </ul>
+            </li>
+            <li class="mobile-nav-item">
+            <a href="contact.html" class="mobile-nav-link">Contact</a>
+            </li>
+            <li class="mobile-nav-item">
+            <a href="reviews.html" class="mobile-nav-link">Testimonials</a>
+            </li>
+            <li class="mobile-nav-item">
+            <a href="#about" class="mobile-nav-link">About</a>
+            </li>
+        </ul>
+
+        <!-- Mobile Search -->
+        <form action="order.php" method="get" class="mobile-search-form">
+            <input type="search" name="q" class="mobile-search-input" placeholder="Search..." aria-label="Search">
+            <button type="submit" class="mobile-search-button" aria-label="Search">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <circle cx="11" cy="11" r="8"/>
+                <path d="M21 21l-4.35-4.35"/>
+            </svg>
+            </button>
+        </form>
+        </div>
+    </div>
+    </div>
+</header>
+
+<!-- Header JavaScript -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const header = document.querySelector('.header-asymmetric-diagonal');
+    const hamburger = document.querySelector('.hamburger-menu');
+    const mobileOverlay = document.querySelector('.mobile-menu-overlay');
+    const mobileClose = document.querySelector('.mobile-close');
+    const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+    
+    // Desktop dropdown toggle
+    const dropdownTrigger = document.querySelector('.dropdown-trigger');
+    const dropdownMenu = document.querySelector('.dropdown-menu-new');
+    
+    if (dropdownTrigger && dropdownMenu) {
+    dropdownTrigger.addEventListener('click', function(e) {
+        e.preventDefault();
+        const isExpanded = this.getAttribute('aria-expanded') === 'true';
+        this.setAttribute('aria-expanded', !isExpanded);
+        dropdownMenu.classList.toggle('dropdown-active');
+    });
+    
+    // Close dropdown when clicking outside
+    document.addEventListener('click', function(e) {
+        if (!e.target.closest('.has-dropdown')) {
+        dropdownTrigger.setAttribute('aria-expanded', 'false');
+        dropdownMenu.classList.remove('dropdown-active');
+        }
+    });
+    }
+    
+    // Mobile menu toggle
+    if (hamburger && mobileOverlay) {
+    hamburger.addEventListener('click', function() {
+        const isExpanded = this.getAttribute('aria-expanded') === 'true';
+        this.setAttribute('aria-expanded', !isExpanded);
+        mobileOverlay.classList.toggle('mobile-menu-active');
+        document.body.style.overflow = isExpanded ? '' : 'hidden';
+    });
+    }
+    
+    // Close mobile menu
+    if (mobileClose) {
+    mobileClose.addEventListener('click', function() {
+        mobileOverlay.classList.remove('mobile-menu-active');
+        hamburger.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+    });
+    }
+    
+    // Close mobile menu when clicking overlay
+    if (mobileOverlay) {
+    mobileOverlay.addEventListener('click', function(e) {
+        if (e.target === mobileOverlay) {
+        mobileOverlay.classList.remove('mobile-menu-active');
+        hamburger.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+        }
+    });
+    }
+    
+    // Close mobile menu when clicking nav links
+    mobileNavLinks.forEach(link => {
+    if (!link.classList.contains('mobile-dropdown-trigger')) {
+        link.addEventListener('click', function() {
+        mobileOverlay.classList.remove('mobile-menu-active');
+        hamburger.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+        });
+    }
+    });
+    
+    // Mobile dropdown toggle
+    const mobileDropdownTrigger = document.querySelector('.mobile-dropdown-trigger');
+    const mobileDropdownMenu = document.querySelector('.mobile-dropdown-menu-new');
+    
+    if (mobileDropdownTrigger && mobileDropdownMenu) {
+    mobileDropdownTrigger.addEventListener('click', function(e) {
+        e.preventDefault();
+        this.classList.toggle('mobile-dropdown-open');
+        mobileDropdownMenu.classList.toggle('mobile-dropdown-active');
+    });
+    }
+    
+    // Sticky header on scroll
+    let lastScroll = 0;
+    window.addEventListener('scroll', function() {
+    const currentScroll = window.pageYOffset;
+    
+    if (currentScroll > 100) {
+        header.classList.add('header-scrolled');
+    } else {
+        header.classList.remove('header-scrolled');
+    }
+    
+    lastScroll = currentScroll;
+    });
+});
+</script>
+
+<main>
+
+
+
+
+<!-- Testimonials Block: Carousel Design with CSS-Only Animation -->
+<section class="testimonials-carousel-section" id="testimonials-block-rev3x" data-aos="fade-up">
+    <div class="container">
+    <div class="testimonials-header">
+        <h2 class="testimonials-title">What Our Clients Say</h2>
+    </div>
+    
+    <div class="testimonials-carousel-wrapper">
+        <input type="radio" name="testimonial-slide" id="slide-1" class="carousel-radio" checked>
+        <input type="radio" name="testimonial-slide" id="slide-2" class="carousel-radio">
+        <input type="radio" name="testimonial-slide" id="slide-3" class="carousel-radio">
+        
+        <div class="testimonials-carousel-container">
+        <div class="testimonials-track">
+            <!-- Testimonial 1 -->
+            <div class="testimonial-card testimonial-slide-1">
+            <div class="testimonial-content">
+                <div class="quote-icon">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 28C12 24.6863 14.6863 22 18 22V18C12.4772 18 8 22.4772 8 28V36C8 38.2091 9.79086 40 12 40H16C18.2091 40 20 38.2091 20 36V28H12Z" fill="currentColor" opacity="0.2"/>
+                    <path d="M30 28C30 24.6863 32.6863 22 36 22V18C30.4772 18 26 22.4772 26 28V36C26 38.2091 27.7909 40 30 40H34C36.2091 40 38 38.2091 38 36V28H30Z" fill="currentColor" opacity="0.2"/>
+                </svg>
+                </div>
+                <p class="testimonial-text">EIHLK Coffee Shop is an absolute gem! The ambiance is cozy and welcoming, making it the perfect spot to relax with a cup of their delicious brew. The staff is incredibly friendly and attentive, always ensuring a top-notch experience. Their selection of pastries complements the coffee perfectly. Highly recommend visiting if you're in the area! - Jessica M.</p>
+                <div class="testimonial-author">
+                <div class="author-avatar">
+                    <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="32" cy="32" r="32" fill="#6366f1"/>
+                    <circle cx="32" cy="24" r="10" fill="#ffffff"/>
+                    <path d="M20 44C20 38.4772 24.4772 34 30 34H34C39.5228 34 44 38.4772 44 44V48H20V44Z" fill="#ffffff"/>
+                    </svg>
+                </div>
+                <div class="author-info">
+                    <h4 class="author-name">Martin Bennett</h4>
+                    <div class="star-rating">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="#fbbf24" xmlns="http://www.w3.org/2000/svg"><path d="M10 1L12.5 7.5L19 8.5L14.5 13L15.5 19L10 16L4.5 19L5.5 13L1 8.5L7.5 7.5L10 1Z"/></svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="#fbbf24" xmlns="http://www.w3.org/2000/svg"><path d="M10 1L12.5 7.5L19 8.5L14.5 13L15.5 19L10 16L4.5 19L5.5 13L1 8.5L7.5 7.5L10 1Z"/></svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="#fbbf24" xmlns="http://www.w3.org/2000/svg"><path d="M10 1L12.5 7.5L19 8.5L14.5 13L15.5 19L10 16L4.5 19L5.5 13L1 8.5L7.5 7.5L10 1Z"/></svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="#fbbf24" xmlns="http://www.w3.org/2000/svg"><path d="M10 1L12.5 7.5L19 8.5L14.5 13L15.5 19L10 16L4.5 19L5.5 13L1 8.5L7.5 7.5L10 1Z"/></svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="#fbbf24" xmlns="http://www.w3.org/2000/svg"><path d="M10 1L12.5 7.5L19 8.5L14.5 13L15.5 19L10 16L4.5 19L5.5 13L1 8.5L7.5 7.5L10 1Z"/></svg>
+                    </div>
+                </div>
+                </div>
+            </div>
+            </div>
+            
+            <!-- Testimonial 2 -->
+            <div class="testimonial-card testimonial-slide-2">
+            <div class="testimonial-content">
+                <div class="quote-icon">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 28C12 24.6863 14.6863 22 18 22V18C12.4772 18 8 22.4772 8 28V36C8 38.2091 9.79086 40 12 40H16C18.2091 40 20 38.2091 20 36V28H12Z" fill="currentColor" opacity="0.2"/>
+                    <path d="M30 28C30 24.6863 32.6863 22 36 22V18C30.4772 18 26 22.4772 26 28V36C26 38.2091 27.7909 40 30 40H34C36.2091 40 38 38.2091 38 36V28H30Z" fill="currentColor" opacity="0.2"/>
+                </svg>
+                </div>
+                <p class="testimonial-text">I stumbled upon EIHLK Coffee Shop and it was a delightful surprise! The aroma of freshly brewed coffee greets you as you walk in, instantly lifting your spirits. The baristas are talented and passionate about their craft, and it shows in every cup. I particularly love their seasonal blends, which never fail to impress. A must-visit for any coffee enthusiast! - Daniel R.</p>
+                <div class="testimonial-author">
+                <div class="author-avatar">
+                    <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="32" cy="32" r="32" fill="#ec4899"/>
+                    <circle cx="32" cy="24" r="10" fill="#ffffff"/>
+                    <path d="M20 44C20 38.4772 24.4772 34 30 34H34C39.5228 34 44 38.4772 44 44V48H20V44Z" fill="#ffffff"/>
+                    </svg>
+                </div>
+                <div class="author-info">
+                    <h4 class="author-name">Skylar Johnson</h4>
+                    <div class="star-rating">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="#fbbf24" xmlns="http://www.w3.org/2000/svg"><path d="M10 1L12.5 7.5L19 8.5L14.5 13L15.5 19L10 16L4.5 19L5.5 13L1 8.5L7.5 7.5L10 1Z"/></svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="#fbbf24" xmlns="http://www.w3.org/2000/svg"><path d="M10 1L12.5 7.5L19 8.5L14.5 13L15.5 19L10 16L4.5 19L5.5 13L1 8.5L7.5 7.5L10 1Z"/></svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="#fbbf24" xmlns="http://www.w3.org/2000/svg"><path d="M10 1L12.5 7.5L19 8.5L14.5 13L15.5 19L10 16L4.5 19L5.5 13L1 8.5L7.5 7.5L10 1Z"/></svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="#fbbf24" xmlns="http://www.w3.org/2000/svg"><path d="M10 1L12.5 7.5L19 8.5L14.5 13L15.5 19L10 16L4.5 19L5.5 13L1 8.5L7.5 7.5L10 1Z"/></svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="#fbbf24" xmlns="http://www.w3.org/2000/svg"><path d="M10 1L12.5 7.5L19 8.5L14.5 13L15.5 19L10 16L4.5 19L5.5 13L1 8.5L7.5 7.5L10 1Z"/></svg>
+                    </div>
+                </div>
+                </div>
+            </div>
+            </div>
+            
+            <!-- Testimonial 3 -->
+            <div class="testimonial-card testimonial-slide-3">
+            <div class="testimonial-content">
+                <div class="quote-icon">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 28C12 24.6863 14.6863 22 18 22V18C12.4772 18 8 22.4772 8 28V36C8 38.2091 9.79086 40 12 40H16C18.2091 40 20 38.2091 20 36V28H12Z" fill="currentColor" opacity="0.2"/>
+                    <path d="M30 28C30 24.6863 32.6863 22 36 22V18C30.4772 18 26 22.4772 26 28V36C26 38.2091 27.7909 40 30 40H34C36.2091 40 38 38.2091 38 36V28H30Z" fill="currentColor" opacity="0.2"/>
+                </svg>
+                </div>
+                <p class="testimonial-text">EIHLK has quickly become my go-to coffee shop. The atmosphere is perfect for both work and leisure, with plenty of comfy seating and a calm vibe. Their coffee is simply outstanding, with a rich and full-bodied flavor that keeps me coming back for more. Plus, their commitment to sustainability is commendable. EIHLK is truly a standout in the coffee scene! - Emily S.</p>
+                <div class="testimonial-author">
+                <div class="author-avatar">
+                    <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="32" cy="32" r="32" fill="#14b8a6"/>
+                    <circle cx="32" cy="24" r="10" fill="#ffffff"/>
+                    <path d="M20 44C20 38.4772 24.4772 34 30 34H34C39.5228 34 44 38.4772 44 44V48H20V44Z" fill="#ffffff"/>
+                    </svg>
+                </div>
+                <div class="author-info">
+                    <h4 class="author-name">Josep Murphy</h4>
+                    <div class="star-rating">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="#fbbf24" xmlns="http://www.w3.org/2000/svg"><path d="M10 1L12.5 7.5L19 8.5L14.5 13L15.5 19L10 16L4.5 19L5.5 13L1 8.5L7.5 7.5L10 1Z"/></svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="#fbbf24" xmlns="http://www.w3.org/2000/svg"><path d="M10 1L12.5 7.5L19 8.5L14.5 13L15.5 19L10 16L4.5 19L5.5 13L1 8.5L7.5 7.5L10 1Z"/></svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="#fbbf24" xmlns="http://www.w3.org/2000/svg"><path d="M10 1L12.5 7.5L19 8.5L14.5 13L15.5 19L10 16L4.5 19L5.5 13L1 8.5L7.5 7.5L10 1Z"/></svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="#fbbf24" xmlns="http://www.w3.org/2000/svg"><path d="M10 1L12.5 7.5L19 8.5L14.5 13L15.5 19L10 16L4.5 19L5.5 13L1 8.5L7.5 7.5L10 1Z"/></svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="#fbbf24" xmlns="http://www.w3.org/2000/svg"><path d="M10 1L12.5 7.5L19 8.5L14.5 13L15.5 19L10 16L4.5 19L5.5 13L1 8.5L7.5 7.5L10 1Z"/></svg>
+                    </div>
+                </div>
+                </div>
+            </div>
+            </div>
+        </div>
+        </div>
+        
+        <!-- Carousel Navigation -->
+        <div class="carousel-navigation">
+        <label for="slide-1" class="nav-button nav-prev" data-slide="3" aria-label="Previous testimonial">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </label>
+        <label for="slide-2" class="nav-button nav-next" data-slide="2" aria-label="Next testimonial">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </label>
+        </div>
+        
+        <!-- Carousel Pagination -->
+        <div class="carousel-pagination">
+        <label for="slide-1" class="pagination-dot" aria-label="Go to testimonial 1"></label>
+        <label for="slide-2" class="pagination-dot" aria-label="Go to testimonial 2"></label>
+        <label for="slide-3" class="pagination-dot" aria-label="Go to testimonial 3"></label>
+        </div>
+    </div>
+    
+    <!-- Fallback Static Layout (No JS) -->
+    <noscript>
+        <div class="testimonials-static-grid">
+        <div class="testimonial-card-static">
+            <div class="testimonial-content">
+            <div class="quote-icon">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 28C12 24.6863 14.6863 22 18 22V18C12.4772 18 8 22.4772 8 28V36C8 38.2091 9.79086 40 12 40H16C18.2091 40 20 38.2091 20 36V28H12Z" fill="currentColor" opacity="0.2"/>
+                <path d="M30 28C30 24.6863 32.6863 22 36 22V18C30.4772 18 26 22.4772 26 28V36C26 38.2091 27.7909 40 30 40H34C36.2091 40 38 38.2091 38 36V28H30Z" fill="currentColor" opacity="0.2"/>
+                </svg>
+            </div>
+            <p class="testimonial-text">EIHLK Coffee Shop is an absolute gem! The ambiance is cozy and welcoming, making it the perfect spot to relax with a cup of their delicious brew. The staff is incredibly friendly and attentive, always ensuring a top-notch experience. Their selection of pastries complements the coffee perfectly. Highly recommend visiting if you're in the area! - Jessica M.</p>
+            <div class="testimonial-author">
+                <div class="author-avatar">
+                <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="32" cy="32" r="32" fill="#6366f1"/>
+                    <circle cx="32" cy="24" r="10" fill="#ffffff"/>
+                    <path d="M20 44C20 38.4772 24.4772 34 30 34H34C39.5228 34 44 38.4772 44 44V48H20V44Z" fill="#ffffff"/>
+                </svg>
+                </div>
+                <div class="author-info">
+                <h4 class="author-name">Martin Bennett</h4>
+                </div>
+            </div>
+            </div>
+        </div>
+        
+        <div class="testimonial-card-static">
+            <div class="testimonial-content">
+            <div class="quote-icon">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 28C12 24.6863 14.6863 22 18 22V18C12.4772 18 8 22.4772 8 28V36C8 38.2091 9.79086 40 12 40H16C18.2091 40 20 38.2091 20 36V28H12Z" fill="currentColor" opacity="0.2"/>
+                <path d="M30 28C30 24.6863 32.6863 22 36 22V18C30.4772 18 26 22.4772 26 28V36C26 38.2091 27.7909 40 30 40H34C36.2091 40 38 38.2091 38 36V28H30Z" fill="currentColor" opacity="0.2"/>
+                </svg>
+            </div>
+            <p class="testimonial-text">I stumbled upon EIHLK Coffee Shop and it was a delightful surprise! The aroma of freshly brewed coffee greets you as you walk in, instantly lifting your spirits. The baristas are talented and passionate about their craft, and it shows in every cup. I particularly love their seasonal blends, which never fail to impress. A must-visit for any coffee enthusiast! - Daniel R.</p>
+            <div class="testimonial-author">
+                <div class="author-avatar">
+                <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="32" cy="32" r="32" fill="#ec4899"/>
+                    <circle cx="32" cy="24" r="10" fill="#ffffff"/>
+                    <path d="M20 44C20 38.4772 24.4772 34 30 34H34C39.5228 34 44 38.4772 44 44V48H20V44Z" fill="#ffffff"/>
+                </svg>
+                </div>
+                <div class="author-info">
+                <h4 class="author-name">Skylar Johnson</h4>
+                </div>
+            </div>
+            </div>
+        </div>
+        
+        <div class="testimonial-card-static">
+            <div class="testimonial-content">
+            <div class="quote-icon">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 28C12 24.6863 14.6863 22 18 22V18C12.4772 18 8 22.4772 8 28V36C8 38.2091 9.79086 40 12 40H16C18.2091 40 20 38.2091 20 36V28H12Z" fill="currentColor" opacity="0.2"/>
+                <path d="M30 28C30 24.6863 32.6863 22 36 22V18C30.4772 18 26 22.4772 26 28V36C26 38.2091 27.7909 40 30 40H34C36.2091 40 38 38.2091 38 36V28H30Z" fill="currentColor" opacity="0.2"/>
+                </svg>
+            </div>
+            <p class="testimonial-text">EIHLK has quickly become my go-to coffee shop. The atmosphere is perfect for both work and leisure, with plenty of comfy seating and a calm vibe. Their coffee is simply outstanding, with a rich and full-bodied flavor that keeps me coming back for more. Plus, their commitment to sustainability is commendable. EIHLK is truly a standout in the coffee scene! - Emily S.</p>
+            <div class="testimonial-author">
+                <div class="author-avatar">
+                <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="32" cy="32" r="32" fill="#14b8a6"/>
+                    <circle cx="32" cy="24" r="10" fill="#ffffff"/>
+                    <path d="M20 44C20 38.4772 24.4772 34 30 34H34C39.5228 34 44 38.4772 44 44V48H20V44Z" fill="#ffffff"/>
+                </svg>
+                </div>
+                <div class="author-info">
+                <h4 class="author-name">Josep Murphy</h4>
+                </div>
+            </div>
+            </div>
+        </div>
+        </div>
+    </noscript>
+    </div>
+</section>
+
+
+
+
+
+</main>
+<footer class="footer-block-modern" id="footer-section-xyz">
+    <div class="footer-container">
+    <!-- Company Info Section -->
+    <div class="footer-company-info" >
+        <h3 class="footer-brand">EIHLK</h3>
+        <div class="footer-contact-details">
+        <div class="footer-contact-item">
+            <svg class="footer-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/>
+            </svg>
+            <p class="footer-address">USA, San Francisco, 35 McClure Ports</p>
+        </div>
+        <div class="footer-contact-item">
+            <svg class="footer-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/>
+            </svg>
+            <a href="tel:1 321-000-8334" class="footer-phone">1 321-000-8334</a>
+        </div>
+        </div>
+    </div>
+
+    <!-- Navigation Links Section -->
+    <div class="footer-navigation" >
+        <nav class="footer-nav-grid">
+        <div class="footer-nav-column">
+            <h4 class="footer-nav-title">Navigation</h4>
+            <ul class="footer-nav-list">
+            <li><a href="discover-the-art-of-coffee-with-eihlks-barista-training-program.html" class="footer-link">Discover the Art of Coffee with EIHLK's Barista Training Program</a></li>
+            <li><a href="celebrating-the-passion-of-coffee-lovers-with-eihlk.html" class="footer-link">Celebrating the Passion of Coffee Lovers with EIHLK</a></li>
+            </ul>
+        </div>
+        <div class="footer-nav-column">
+            <h4 class="footer-nav-title">Legal</h4>
+            <ul class="footer-nav-list">
+            <li><a href="policy.html" class="footer-link">Privacy Policy</a></li>
+            <li><a href="terms.html" class="footer-link">Terms and Conditions</a></li>
+            </ul>
+        </div>
+        </nav>
+    </div>
+    </div>
+
+    <!-- Footer Bottom Bar -->
+    <div class="footer-bottom" >
+    <div class="footer-divider"></div>
+    <p class="footer-copyright">© 2025 All rights reserved. EIHLK</p>
+    </div>
+
+    <!-- Decorative Gradient Element -->
+    <div class="footer-gradient-accent"></div>
+</footer>
+
+
+
+    <script type="text/javascript" src="js/popper.js"></script><script> window.start.init({Palette:"palette1",Mode:"banner bottom",Time:"0", Message: "We use cookies to improve the site and its user experience. By continuing to use the site, you agree to the use of cookies. You can always disable cookies in your browser settings.", ButtonText: "Accept", LinkText: "Learn more"})</script>
+        
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+    <script>AOS.init();</script>
+    </body>
+</html>
